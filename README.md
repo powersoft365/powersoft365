@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Md Billal Yasir
 
-🚀 **Full Stack Web Developer** | Real-Time & Scalable Systems  
+🚀 **Full Stack Developer** 
 📍 Nicosia, Cyprus | 💼 Currently at **Powersoft**  
 🌐 [Portfolio Website](https://spiderh.com)  
 
