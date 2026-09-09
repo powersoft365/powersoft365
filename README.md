@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Md Billal Yasir
 
-🚀 **Software Developer | Full Stack Developer**  
+🚀 **Software Developer**  
 📍 Nicosia, Cyprus  
 💼 Currently at **Powersoft365**  
 🌐 [billalyasir.com](https://billalyasir.com)  
