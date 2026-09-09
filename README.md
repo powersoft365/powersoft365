@@ -4,8 +4,6 @@
 📍 Nicosia, Cyprus  
 💼 Currently at **Powersoft365**  
 🌐 [billalyasir.com](https://billalyasir.com)  
-📧 [billalyasir5@gmail.com](mailto:billalyasir5@gmail.com)
-
 ---
 
 ## 👨‍💻 About Me
